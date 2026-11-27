@@ -46,12 +46,6 @@ export const ALL_PROJECT_ITEMS: Map<string, JSX.Element[]> = new Map<string, JSX
             subtext="Finite Vault, Battles, Trials, Multiquesting: Below link old version of project, updated eventually"
             link="https://infinitegame.markobacon.com/"
         />,
-        <ProjectItem
-            title="Teas of the Kingdom"
-            description={["A", "narrative focused", "2.5D game build in", "Godot", ". Uncover a conspiracy, draw out the", "power of your seals", "and most importantly,", "make tea.", "Self-imposed prototype deadline of July 1st; focus on learning game development and", "digitally painting all assets myself."]}
-            subtext="All my updates can be seen on BlueSky on the link below, which will stand in until the itch page is ready for public playtest."
-            link="https://bsky.app/profile/dendrobyte.bsky.social/post/3mm5buglpus27"
-        />
     ]],
     ["General/Web Dev",[
         <ProjectItem
@@ -80,6 +74,18 @@ export const ALL_PROJECT_ITEMS: Map<string, JSX.Element[]> = new Map<string, JSX
         />
     ]],
     ["Games", [
+        <ProjectItem
+            title="Mask-erade (tbn. Eye of Attention)"
+            description={["A", "spatial awareness", "memory match observation game, created using", "Godot", ". ", "Potential 2027 game candidate,", "made during Godot Wild Jam 99"]}
+            subtext="Check out the Jam build on itch!"
+            link="https://dendrobyte.itch.io/maskerade"
+        />,
+        <ProjectItem
+            title="Moralitea"
+            description={["A", "narrative focused", "2.5D game build in", "Godot", ". Focused on", "eliciting a moral dilemma", "through a short prototype and most importantly,", "making tea."]}
+            subtext="Check out the part 1 devlog below"
+            link="https://youtu.be/xU0wBG0JYO4"
+        />,
         <ProjectItem
             title="TypeSkiier (Jan-Feb '26)"
             description={["A 2D typing game", "written in Lua using the Love2D engine.", "Still in pre-development, so no final version uploaded yet. Uses Kenney's asset pack(s)."]}

@@ -41,7 +41,19 @@ export default ProjectItem;
 export const ALL_PROJECT_ITEMS: Map<string, JSX.Element[]> = new Map<string, JSX.Element[]>([
     ["Current", [
         <ProjectItem
-            title="Project Harbinger (prev. Infinite Game"
+            title="Game TBD"
+            description={["Currently thinking of a game project to run with full time in 2027, while streaming its development on YouTube and making videos around it."]}
+            subtext=""
+            link=""
+        />,
+        <ProjectItem
+            title="Solo Artist Curriculum"
+            description={["A map for a self directed artist to learn the fundamentals. Currently on term 3! Not made by me, I'm using it as a compass and streaming my work on YouTube."]}
+            subtext="Put together by someone named Radiorunner"
+            link="https://www.soloartcurriculum.com/"
+        />,
+        <ProjectItem
+            title="Project Harbinger"
             description={["A", "full stack web application", "built to empower people to be players in their own lives,", "creating mindfulness about where they want to go", "in a world full of distractions"]}
             subtext="Finite Vault, Battles, Trials, Multiquesting: Below link old version of project, updated eventually"
             link="https://infinitegame.markobacon.com/"
